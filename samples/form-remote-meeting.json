@@ -1,0 +1,6 @@
+{
+  "channel": "internet",
+  "met_in_person_before_complete": true,
+  "observation": {"ethnicity": "Not Hispanic or Latino", "race": ["White"], "sex": "Male"},
+  "co_applicant": "none"
+}

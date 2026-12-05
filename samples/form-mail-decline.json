@@ -1,0 +1,8 @@
+{
+  "channel": "mail",
+  "declined": {"ethnicity": true, "race": true, "sex": true},
+  "co_applicant": "present",
+  "co": {
+    "selections": {"ethnicity": ["Not Hispanic or Latino"], "race": ["Black or African American"], "sex": ["Male"]}
+  }
+}

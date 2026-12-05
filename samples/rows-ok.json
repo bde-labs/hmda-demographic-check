@@ -1,0 +1,16 @@
+[
+  {
+    "row": "loan-001", "channel": "mail", "action_taken": 1, "age": 41, "income": 85,
+    "ethnicity": [11, 2], "race": [5, 21], "sex": 2,
+    "ethnicity_obs": 2, "race_obs": 2, "sex_obs": 2,
+    "co_ethnicity": [5], "co_race": [8], "co_sex": 5,
+    "co_ethnicity_obs": 4, "co_race_obs": 4, "co_sex_obs": 4, "co_age": 9999
+  },
+  {
+    "row": "loan-002", "channel": "in_person", "action_taken": 3, "age": 8888, "income": "NA",
+    "ethnicity": [4], "race": [7], "sex": 4,
+    "ethnicity_obs": 3, "race_obs": 3, "sex_obs": 3,
+    "co_ethnicity": [5], "co_race": [8], "co_sex": 5,
+    "co_ethnicity_obs": 4, "co_race_obs": 4, "co_sex_obs": 4
+  }
+]
