@@ -1,0 +1,26 @@
+#!/usr/bin/env bash
+set -u
+cd "$(dirname "$0")" || exit 1
+export PYTHONDONTWRITEBYTECODE=1
+fail=0
+python3 -B -m unittest discover -s tests -t . || fail=1
+expect() {
+  want=$1
+  shift
+  python3 -B -m hmda_demographic_check "$@" >/dev/null 2>&1
+  code=$?
+  [ "$code" -eq "$want" ] || { echo "expected exit $want for: $*, got $code"; fail=1; }
+}
+expect 0 encode samples/form-in-person.json
+expect 0 encode samples/form-mail-decline.json
+expect 0 encode samples/form-remote-meeting.json
+expect 0 encode samples/form-trust.json
+expect 0 lar samples/rows-ok.json
+expect 1 lar samples/rows-bad.json
+expect 1 lar --json samples/rows-bad.json
+expect 2 lar samples/rows-broken.json
+expect 2 lar samples/missing.json
+expect 2 --bogus
+expect 2
+if [ $fail -eq 0 ]; then echo "check: ok"; else echo "check: FAILED"; fail=1; fi
+exit $fail
