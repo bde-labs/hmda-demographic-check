@@ -1,0 +1,9 @@
+{
+  "channel": "in_person",
+  "selections": {
+    "ethnicity": ["Mexican"],
+    "race": ["White", "Asian Indian"],
+    "sex": ["Female"]
+  },
+  "co_applicant": "none"
+}
